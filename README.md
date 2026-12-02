@@ -10,7 +10,8 @@ and ecosystem carbon dynamics.
 
 ## 🔬 Research Interests
 
-- Blue carbon and coastal ecosystem monitoring
+- Forest structure and dynamics
+-  Blue carbon and coastal ecosystem monitoring
 - Remote sensing and GIS
 - Google Earth Engine (GEE)
 - Land-use and land-cover change
